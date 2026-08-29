@@ -109,6 +109,99 @@ No amount of browser lockdown tricks or automated software locks can replace a l
 
 A reasonable price increase to fund live human proctoring will not deter students. What it will do is permanently silence critics who question the basic academic integrity of alternative credit testing.
 
+## The Growing Landscape of Competency-Based Higher Education
+
+Recent investigative reports have disproportionately singled out the University of Maine at Presque Isle (UMPI) as though self-paced competency programs were a rogue anomaly. That narrative collapses when examining the broader higher education landscape. 
+
+According to data from the National Survey of Postsecondary Competency-Based Education (NSPCBE) conducted by the American Institutes for Research (AIR), approximately 76 higher education institutions across the United States operate fully accredited, degree-granting competency-based programs. Because decoupling instruction from the century-old credit hour requires extensive federal and regional substantive change approvals, these institutions represent a rigorous, highly regulated vanguard of modern higher education.
+
+Flagship state universities with Division I athletics, renowned medical centers, and top-tier research profiles offer accredited self-paced degree tracks that evaluate demonstrated output rather than classroom seat time. The following directory demonstrates that UMPI is simply part of a broad, reputable national movement modernizing post-secondary credentialing.
+
+### United States: Public State Universities & Systems
+
+| Institution | Program Name | Model & Delivery Format | Accreditor |
+| :--- | :--- | :--- | :--- |
+| **University of Maine at Presque Isle (UMPI)** | *YourPace* | 8-week flat-rate competency terms | NECHE |
+| **University of Wisconsin System** | *UW Flexible Option* | Direct assessment subscription periods | HLC |
+| **University of Kansas** | *Jayhawk Flex* | Self-paced graduate and undergraduate CBE modules | HLC |
+| **Purdue University Global** | *ExcelTrack* | 6-week competency-based module acceleration | HLC |
+| **Northern Arizona University (NAU)** | *Personalized Learning* | 6-month subscription, self-paced mastery | HLC |
+| **East Texas A&M University (ETAMU)** | *CBE Programs (TAB)* | 7-week terms, accelerated competency modules | SACSCOC |
+| **Sam Houston State University (SHSU)** | *CBE-BAAS Programs* | 100% online self-paced competency pathways | SACSCOC |
+| **University of Louisville** | *CBE Degree Programs* | Self-paced modules for working professionals | SACSCOC |
+| **Western Kentucky University (WKU)** | *Bachelor of Interdisciplinary Studies* | Competency-based adult degree completion track | SACSCOC |
+| **University of Memphis** | *CBE Professional Studies* | Experiential learning and competency-evaluated BAAS | SACSCOC |
+| **University of Toledo** | *CBE Degree Completion* | Self-paced competency-based bachelor's pathways | HLC |
+| **University of North Texas (UNT)** | *BAAS Accelerated CBE* | Competency-based degree completion track | SACSCOC |
+| **Athens State University** | *Adult CBE Completion* | Self-paced professional baccalaureate tracks | SACSCOC |
+| **University of Massachusetts Global** | *MyPath* | Self-paced direct assessment degree tracks | WSCUC |
+| **Northern Kentucky University (NKU)** | *Accelerated Adult CBE* | Asynchronous competency-evaluated modules | SACSCOC |
+| **Valdosta State University** | *CBE Leadership Track* | Self-paced organizational leadership bachelor's | SACSCOC |
+
+### United States: Major Private Non-Profit CBE Universities
+
+| Institution | Program Name | Model & Delivery Format | Accreditor |
+| :--- | :--- | :--- | :--- |
+| **Western Governors University (WGU)** | *WGU Core* | 6-month flat-rate terms, direct assessment | NWCCU |
+| **Southern New Hampshire University (SNHU)** | *College for America / CBE* | Project-based direct assessment milestones | NECHE |
+| **University of the People (UoPeople)** | *Online Degree Programs* | Tuition-free, asynchronous flexible degree pathways | WSCUC |
+| **Alverno College** | *Ability-Based Learning* | Historic pioneer of competency-evaluated degrees (since 1973) | HLC |
+| **Lipscomb University** | *Lipscomb Online (CORE)* | Behavioral assessment simulation and badging | SACSCOC |
+| **Franklin University** | *Direct Assessment CBE* | Self-paced competency-based bachelor's tracks | HLC |
+| **Westminster University (Utah)** | *Graduate CBE Programs* | Project-based competency sequences | NWCCU |
+| **Bellevue University** | *Accelerated Cohort & CBE* | Mastery-based degree completion tracks | HLC |
+| **Indiana Wesleyan University (IWU)** | *Adult CBE Pathways* | Self-paced competency-evaluated degree tracks | HLC |
+| **City University of Seattle (CityU)** | *CBE Degree Options* | Performance-based modular assessments | NWCCU |
+| **Davenport University** | *Direct Assessment CBE* | Self-paced professional bachelor's pathways | HLC |
+| **Ottawa University** | *Adult Flexible CBE* | Modular mastery degree completion pathways | HLC |
+| **Walsh University** | *DeVille CBE Programs* | Modular, mastery-evaluated business tracks | HLC |
+| **Wilmington University** | *Experiential & CBE Pathways*| Competency-evaluated undergraduate degrees | MSCHE |
+
+### United States: State Credit Assessment & Adult Transfer Specialists
+
+| Institution | Classification | Model & Delivery Format | Accreditor |
+| :--- | :--- | :--- | :--- |
+| **Thomas Edison State University (TESU)** | Public State (NJ) | Credit-by-exam (TECEP), portfolio PLA, online courses | MSCHE |
+| **Charter Oak State College (COSC)** | Public State (CT) | Transfer credit validation, portfolio PLA, online terms | NECHE |
+| **Excelsior University** | Private Non-Profit (NY) | Challenge exams, portfolio PLA, flexible credit transfer | MSCHE |
+
+### United States: Public Community Colleges with Accredited Direct Assessment / CBE Degrees
+
+| Institution | Location | Program Focus | Accreditor |
+| :--- | :--- | :--- | :--- |
+| **South Texas College** | McAllen, TX | Bachelor of Applied Technology (BAT) and BAAS CBE | SACSCOC |
+| **Coastline College** | Fountain Valley, CA | *Pace+* Direct Assessment Associate Degrees | ACCJC / WASC |
+| **Bakersfield College** | Bakersfield, CA | Direct Assessment Career & Technical Degrees | ACCJC / WASC |
+| **Sinclair Community College** | Dayton, OH | Accelerated Competency-Based Technical Certificates & Degrees | HLC |
+| **Kirkwood Community College** | Cedar Rapids, IA | Direct Assessment Technical and Transfer Pathways | HLC |
+| **Austin Community College** | Austin, TX | Accelerated Competency-Based Information Technology Tracks | SACSCOC |
+| **Broward College** | Fort Lauderdale, FL | Accelerated Competency Certificates and Associate Degrees | SACSCOC |
+| **Salt Lake Community College** | Salt Lake City, UT | Competency-Based Career and Technical Education Degrees | NWCCU |
+
+### Canada: Public Chartered Universities & Polytechnic Degree Pathways
+
+In Canada, post-secondary education is governed provincially by Acts of the Legislature. Canadian institutions have extensively adopted Prior Learning Assessment and Recognition (PLAR), Challenge-for-Credit, and polytechnic baccalaureate bridging pathways that grant full degree credit for verified technical and professional competence:
+
+| Institution | Province | Model & Delivery Format | Recognition / Governance |
+| :--- | :--- | :--- | :--- |
+| **Athabasca University** | Alberta | Continuous monthly enrollment, Challenge-for-Credit CBE exams | Universities Canada / MSCHE |
+| **Thompson Rivers University (TRU-OL)** | British Columbia | Open continuous learning, comprehensive PLAR portfolios, challenge exams | Universities Canada / NWCCU |
+| **NAIT (Northern Alberta Institute of Technology)** | Alberta | Bachelor of Technology (BTech) & BBA technical competency bridge tracks | Alberta Ministry of Advanced Education |
+| **SAIT (Southern Alberta Institute of Technology)** | Alberta | BTech & BBA applied baccalaureate tracks with trades/diploma PLAR | Alberta Ministry of Advanced Education |
+| **MacEwan University** | Alberta | Former community college transitioned to four-year public university | *Post-secondary Learning Act* (Alberta) |
+| **Mount Royal University (MRU)** | Alberta | Former regional college transitioned to four-year public university | *Post-secondary Learning Act* (Alberta) |
+| **British Columbia Institute of Technology (BCIT)** | British Columbia | Applied Bachelor of Technology & Engineering technical bridge degrees | BC Ministry of Post-Secondary Education |
+| **Université TÉLUQ** | Quebec | Continuous-enrollment self-paced distance degree tracks | Université du Québec / QAA |
+
+### Global: International Public Chartered & Open Universities
+
+| Institution | Country | Model & Delivery Format | Recognition / Accreditation |
+| :--- | :--- | :--- | :--- |
+| **The Open University** | United Kingdom | Modular, outcome-based distance degrees | Royal Charter / QAA / MSCHE |
+| **Open Universiteit** | Netherlands | Competence-based modular higher education | State-Funded Public / NVAO |
+| **UNED** | Spain | Modular, comprehensive examination-based mastery | Ministry of Universities Spain / ANECA |
+| **IU International University** | Germany | Continuous online examination and self-paced degree tracks | State-Accredited / FIBAA |
+
 ## References & Key Standards
 
 * **The Carnegie Unit and Seat-Time Standards:**  
