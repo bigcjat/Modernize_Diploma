@@ -130,8 +130,9 @@ A reasonable price increase to fund live human proctoring will not deter student
   Direct PDF: https://media.economics.uconn.edu/working/2007-02.pdf
 
 * **Adult Learners and Prior Credit Demographics:**  
-  National Student Clearinghouse Research Center. (2023). *Some College, No Credential (SCNC) Student Outcomes Report.*  
-  URL: https://nscresearchcenter.org/some-college-no-credential/
+  National Student Clearinghouse Research Center. (2025). *Some College, No Credential (SCNC) Student Outcomes Report.*  
+  URL: https://nscresearchcenter.org/some-college-no-credential/  
+  Direct PDF: https://nscresearchcenter.org/wp-content/uploads/SCNCReport2025.pdf
 
 * **Federal Secondary Equivalency Standards:**  
   U.S. Department of Education. *Title IV, 34 CFR § 600.2: Definitions and Secondary School Equivalency.* Electronic Code of Federal Regulations.  
