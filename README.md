@@ -109,6 +109,49 @@ No amount of browser lockdown tricks or automated software locks can replace a l
 
 A reasonable price increase to fund live human proctoring will not deter students. What it will do is permanently silence critics who question the basic academic integrity of alternative credit testing.
 
+## References & Key Standards
+
+* **The Carnegie Unit and Seat-Time Standards:**  
+  Silva, E., White, T., & Toch, T. (2015). *The Carnegie Unit: A Century-Old Standard in a Changing Education Landscape.* Carnegie Foundation for the Advancement of Teaching / ERIC Institute of Education Sciences (ED554803).  
+  URL: https://eric.ed.gov/?id=ED554803  
+  Direct PDF: https://files.eric.ed.gov/fulltext/ED554803.pdf
+
+* **Prior Learning Assessment (PLA) and Adult Completion Outcomes:**  
+  Council for Adult and Experiential Learning (CAEL) & Western Interstate Commission for Higher Education (WICHE). (2020). *The PLA Boost: Results from a 72-Institution Targeted Study of Prior Learning Assessment and Adult Student Outcomes.*  
+  URL: https://www.wiche.edu/key-initiatives/recognition-of-learning/
+
+* **Alternative Postsecondary Credentials and Pathways:**  
+  Brown, J., & Kurzweil, M. (2017). *The Complex Universe of Alternative Postsecondary Credentials and Pathways.* American Academy of Arts & Sciences (Commission on the Future of Undergraduate Education).  
+  URL: https://www.amacad.org/publication/complex-universe-alternative-postsecondary-credentials-and-pathways  
+  Direct PDF: https://www.amacad.org/sites/default/files/publication/downloads/CFUE_Alternative-Pathways.pdf
+
+* **Online Exam Proctoring and Testing Integrity:**  
+  Harmon, O. R., & Lambrinos, J. (2007). *Are Online Exams an Invitation to Cheat? A Study of Proctored vs. Unproctored Assessments.* University of Connecticut Department of Economics Working Paper Series (Working Paper 2007-02).  
+  Direct PDF: https://media.economics.uconn.edu/working/2007-02.pdf
+
+* **Adult Learners and Prior Credit Demographics:**  
+  National Student Clearinghouse Research Center. (2023). *Some College, No Credential (SCNC) Student Outcomes Report.*  
+  URL: https://nscresearchcenter.org/some-college-no-credential/
+
+* **Federal Secondary Equivalency Standards:**  
+  U.S. Department of Education. *Title IV, 34 CFR § 600.2: Definitions and Secondary School Equivalency.* Electronic Code of Federal Regulations.  
+  URL: https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-600/subpart-A/section-600.2
+
+* **Secondary Credential Signaling and Workforce Validation:**  
+  Tyler, J. H. (2002). *The Economic Benefits of the GED: A Research Synthesis.* National Center for the Study of Adult Learning and Literacy (NCSALL) / ERIC Institute of Education Sciences (ED471977).  
+  URL: https://eric.ed.gov/?id=ED471977  
+  Direct PDF: https://files.eric.ed.gov/fulltext/ED471977.pdf
+
+* **Regional Accreditation and Institutional Residency Requirements:**  
+  New England Commission of Higher Education (NECHE). *Standards for Accreditation: Standard 4 (The Academic Program).*  
+  URL: https://www.neche.org/standards-for-accreditation/
+
+* **International Credential Provenance Framework:**  
+  European Commission. *The European Higher Education Area Diploma Supplement Guidelines.* European Education Area.  
+  URL: https://education.ec.europa.eu/education-levels/higher-education/inclusive-and-connected-higher-education/diploma-supplement
+
 ---
 
 *AI Disclosure: Some AI tools were used for formatting, grammar, and continuity.*
+
+
