@@ -178,6 +178,12 @@ Flagship state universities with Division I athletics, renowned medical centers,
 | **Broward College** | Fort Lauderdale, FL | Accelerated Competency Certificates and Associate Degrees | SACSCOC |
 | **Salt Lake Community College** | Salt Lake City, UT | Competency-Based Career and Technical Education Degrees | NWCCU |
 
+### United States: Nationally Accredited & For-Profit CBE Institutions
+
+| Institution | Location | Program Focus | Accreditor |
+| :--- | :--- | :--- | :--- |
+| **Newlane University** | Lehi, UT | Fully self-paced online bachelor's programs, monthly subscription tuition | DEAC |
+
 ### Canada: Public Chartered Universities & Polytechnic Degree Pathways
 
 In Canada, post-secondary education is governed provincially by Acts of the Legislature. Canadian institutions have extensively adopted Prior Learning Assessment and Recognition (PLAR), Challenge-for-Credit, and polytechnic baccalaureate bridging pathways that grant full degree credit for verified technical and professional competence:
